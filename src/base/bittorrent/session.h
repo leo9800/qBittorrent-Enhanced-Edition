@@ -264,6 +264,10 @@ namespace BitTorrent
         virtual QStringList shadowBannedIPs() const = 0;
         virtual void setShadowBannedIPs(const QStringList &newList) = 0;
 
+        // Upstream Fingerprint
+        virtual bool isUpstreamFingerprintEnabled() const = 0;
+        virtual void setUpstreamFingerprint(bool value) = 0;
+
         virtual int globalDownloadSpeedLimit() const = 0;
         virtual void setGlobalDownloadSpeedLimit(int limit) = 0;
         virtual int globalUploadSpeedLimit() const = 0;

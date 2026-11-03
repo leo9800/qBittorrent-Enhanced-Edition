@@ -552,6 +552,10 @@ namespace BitTorrent
         QStringList shadowBannedIPs() const override;
         void setShadowBannedIPs(const QStringList &newList) override;
 
+        // Upstream Fingerprint
+        bool isUpstreamFingerprintEnabled() const override;
+        void setUpstreamFingerprint(bool value) override;
+
     signals:
         void addTorrentAlertsReceived(qsizetype count);
 
@@ -848,6 +852,7 @@ namespace BitTorrent
         CachedSettingValue<bool> m_autoBanBTPlayerPeer;
         CachedSettingValue<bool> m_shadowBan;
         CachedSettingValue<QStringList> m_shadowBannedIPs;
+        CachedSettingValue<bool> m_upstreamFingerprint;
 
         bool m_isRestored = false;
         bool m_isPaused = isStartPaused();

@@ -458,6 +458,8 @@ public:
     void setAutoBanBTPlayerPeer(bool checked);
     bool getShadowBan() const;
     void setShadowBan(bool checked);
+    bool getUpstreamFingerprint() const;
+    void setUpstreamFingerprint(const bool checked);
     bool isCookieExpirationEnabled() const;
     void setCookieExpirationEnabled(bool enabled);
     QString getTrackersListUrl() const;

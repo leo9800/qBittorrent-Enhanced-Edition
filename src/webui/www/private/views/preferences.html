@@ -1523,6 +1523,14 @@ Use ';' to split multiple entries. Can use wildcard '*'.)QBT_TR[CONTEXT=OptionsD
                         <input type="checkbox" id="autoBanBittorrentPlayer">
                     </td>
                 </tr>
+                <tr>
+                <td>
+                    <label for="upstreamFingerprint">QBT_TR(Upstream Fingerprint:)QBT_TR[CONTEXT=OptionsDialog]</label>
+                </td>
+                <td>
+                    <input type="checkbox" id="upstreamFingerprint">
+                </td>
+            </tr>
             </tbody>
         </table>
     </fieldset>
@@ -2960,6 +2968,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.)QBT_TR[CONTEXT=OptionsD
                     document.getElementById("autoBanBittorrentPlayer").checked = pref.auto_ban_bt_player_peer;
                     document.getElementById("shadowBan").checked = pref.shadow_ban_enabled;
                     document.getElementById("shadowBannedIPs").value = pref.shadow_banned_IPs;
+                    document.getElementById("upstreamFingerprint").checked = pref.upstream_fingerprint;
                     // libtorrent section
                     document.getElementById("bdecodeDepthLimit").value = pref.bdecode_depth_limit;
                     document.getElementById("bdecodeTokenLimit").value = pref.bdecode_token_limit;
@@ -3484,6 +3493,7 @@ Use ';' to split multiple entries. Can use wildcard '*'.)QBT_TR[CONTEXT=OptionsD
             settings["auto_ban_unknown_peer"] = document.getElementById("autoBanUnknownPeer").checked;
             settings["auto_ban_bt_player_peer"] = document.getElementById("autoBanBittorrentPlayer").checked;
             settings["shadow_ban"] = document.getElementById("shadowBan").checked;
+            settings["upstream_fingerprint"] = document.getElementById("upstreamFingerprint").checked;
             settings["shadow_banned_IPs"] = document.getElementById("shadowBannedIPs").value;
 
             // libtorrent section

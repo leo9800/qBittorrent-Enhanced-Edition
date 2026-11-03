@@ -2258,6 +2258,16 @@ void Preferences::setShadowBan(const bool checked)
     setValue(u"Preferences/Advanced/ShadowBan"_s, checked);
 }
 
+bool Preferences::getUpstreamFingerprint() const
+{
+    return value(u"Preferences/Advanced/UpstreamFingerprint"_s, false);
+}
+
+void Preferences::setUpstreamFingerprint(const bool checked)
+{
+    setValue(u"Preferences/Advanced/UpstreamFingerprint"_s, checked);
+}
+
 bool Preferences::isCookieExpirationEnabled() const
 {
     return value(u"Preferences/WebUI/CookieExpiration"_s, false);
